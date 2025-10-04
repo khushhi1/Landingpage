@@ -1,0 +1,151 @@
+/* ================== VARIABLES & GLOBAL STYLES ================== */
+:root {
+    --primary-color: #3498db;
+    --dark-color: #2c3e50;
+    --font-family: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ================== MAIN CONTAINER & PANELS ================== */
+.container {
+    display: flex;
+    width: 900px;
+    height: 600px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.image-panel {
+    flex: 1;
+    background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1555529771-835f59fc5efe?q=80&w=1287') no-repeat center center/cover;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.image-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.form-panel {
+    flex: 1;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ================== FORM STYLING ================== */
+.form-container {
+    width: 100%;
+}
+
+.form-container h1 {
+    font-size: 2rem;
+    color: var(--dark-color);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: var(--font-family);
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    margin-top: -1rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-button {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.form-button:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+.switch-form {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #777;
+}
+
+.switch-form a {
+    color: var(--primary-color);
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* Helper class to hide the form */
+.hidden {
+    display: none;
+}
+
+/* ================== RESPONSIVENESS ================== */
+@media (max-width: 920px) {
+    .container {
+        flex-direction: column;
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+    .image-panel {
+        display: none; /* Hide image on smaller screens to focus on the form */
+    }
+    .form-panel {
+        padding: 2rem;
+    }
+}
